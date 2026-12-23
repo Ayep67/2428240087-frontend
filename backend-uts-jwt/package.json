@@ -1,0 +1,25 @@
+{
+  "name": "uts-paw2-restful-api-jwt",
+  "version": "2.0.0",
+  "description": "RESTful API UTS PAW2 dengan MongoDB, JWT, dan role admin",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "create:admin": "node scripts/createAdmin.js"
+  },
+  "keywords": ["express", "mongoose", "jwt", "paw2"],
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.4",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.11.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
